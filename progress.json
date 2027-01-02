@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:46:53.382Z",
+  "generated_at": "2027-01-02T17:30:57.379Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -22,6 +22,19 @@
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2027-01-01T18:46:51.682Z",
       "last_pushed_at": "2027-01-01T18:46:51.682Z"
+    },
+    "problem:100": {
+      "kind": "problem",
+      "id": "100",
+      "title": "Implement the Softsign Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/100",
+      "path": "problems/0100-implement-the-softsign-activation-function",
+      "first_solved_at": "2027-01-02T17:30:56.693Z",
+      "last_pushed_at": "2027-01-02T17:30:56.693Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
